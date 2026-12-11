@@ -1,0 +1,36 @@
+
+{
+  "name": "qari-cafe-pos",
+  "version": "5.0.0",
+  "description": "Qari Cafe POS V5 Offline Desktop App",
+  "main": "main.js",
+  "author": "Talha Developer",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^34.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.talhadeveloper.qaricafepos",
+    "productName": "Qari Cafe POS V5",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    }
+  }
+}
