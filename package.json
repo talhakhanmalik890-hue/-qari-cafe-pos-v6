@@ -1,36 +1,29 @@
-
 {
-  "name": "qari-cafe-pos",
+  "name": "qari-cafe-pos-v5",
   "version": "5.0.0",
-  "description": "Qari Cafe POS V5 Offline Desktop App",
+  "description": "Qari Cafe POS V5 - Offline Windows Desktop App",
   "main": "main.js",
-  "author": "Talha Developer",
+  "author": "MTalha",
+  "license": "UNLICENSED",
   "scripts": {
     "start": "electron .",
     "dist:win": "electron-builder --win nsis --publish never"
   },
   "devDependencies": {
-    "electron": "^34.0.0",
+    "electron": "^35.0.0",
     "electron-builder": "^26.0.12"
   },
   "build": {
-    "appId": "com.talhadeveloper.qaricafepos",
+    "appId": "com.mtalha.qaricafepos",
     "productName": "Qari Cafe POS V5",
-    "directories": {
-      "output": "dist"
-    },
-    "files": [
-      "main.js",
-      "index.html",
-      "package.json"
-    ],
-    "win": {
-      "target": "nsis"
-    },
+    "directories": { "output": "dist" },
+    "files": ["index.html", "main.js", "package.json"],
+    "win": { "target": [{ "target": "nsis", "arch": ["x64"] }] },
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
-      "createDesktopShortcut": true
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
     }
   }
 }
