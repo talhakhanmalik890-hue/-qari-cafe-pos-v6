@@ -7,8 +7,7 @@
   "author": "Talha Developer",
   "scripts": {
     "start": "electron .",
-    "dist:win": "electron-builder --win nsis
-    --publish never"
+    "dist:win": "electron-builder --win nsis --publish never"
   },
   "devDependencies": {
     "electron": "^34.0.0",
